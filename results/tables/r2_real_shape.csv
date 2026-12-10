@@ -1,0 +1,3 @@
+grade_type,rho_piDR,rho_mU,sigma_over_pi,C_pred,C_emp
+real,0.954,0.899,0.591,1.086,1.268
+simulated,0.898,0.839,0.562,1.042,1.012

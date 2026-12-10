@@ -1,0 +1,2 @@
+source,dataset,N,base_rate_pct,Gini_real,naive_gap_pp,naive_lo,naive_hi,pred_GiniVar_pp,ratio,C_emp,C_pred,b1_driver,b1_gap_pp,b1_lo,b1_hi
+real_lender_grade,credit_risk,32581,21.82,0.4464,9.681,7.679,11.654,7.615,1.271,1.268,1.086,person_age,-0.636,-1.822,0.603
